@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+        <PreferenceCategory android:title="Formato básico">
+
+            <ListPreference
+                android:key="text_size"
+                android:title="Tamaño del texto"
+                android:entries="@array/text_sizes"
+                android:entryValues="@array/text_sizes"
+                android:defaultValue="16"/>
+
+            <ListPreference
+                android:key="text_color"
+                android:title="Color del texto"
+                android:entries="@array/color_names"
+                android:entryValues="@array/color_values"
+                android:defaultValue="#000000"/>
+
+            <ListPreference
+                android:key="bg_color"
+                android:title="Color de fondo"
+                android:entries="@array/color_names"
+                android:entryValues="@array/color_values"
+                android:defaultValue="#FFFFFF"/>
+
+            <SwitchPreferenceCompat
+                android:key="bold"
+                android:title="Negrita"/>
+
+            <CheckBoxPreference
+                android:key="italic"
+                android:title="Cursiva"/>
+
+        </PreferenceCategory>
+
+        <PreferenceCategory android:title="Formato avanzado">
+
+            <SeekBarPreference
+                android:key="alpha"
+                android:title="Transparencia"
+                android:min="0"
+                android:max="100"
+                android:defaultValue="100"/>
+
+            <SeekBarPreference
+                android:key="rotation"
+                android:title="Rotación"
+                android:min="0"
+                android:max="360"
+                android:defaultValue="0"/>
+
+        </PreferenceCategory>
+
+</androidx.preference.PreferenceScreen>
